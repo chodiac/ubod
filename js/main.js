@@ -4,11 +4,11 @@ const BOOKING = { email: '', endpoint: '' }; // email: where mailto goes (empty 
 const QS = new URLSearchParams(location.search);
 const doc = document.documentElement;
 const mq = matchMedia('(prefers-reduced-motion: reduce)');
-/* motion preference: ?motion=full|reduced (remembered) > saved toggle > OS setting */
+/* motion preference: ?motion=full|reduced (remembered) > saved toggle > full by default (the OS setting is ignored; the header toggle turns it off) */
 const qm = QS.get('motion') || (QS.get('rm') === '1' ? 'reduced' : null);
 if (qm === 'full' || qm === 'reduced') { try { localStorage.setItem('ubod-motion', qm); } catch (e) {} }
 let saved = null; try { saved = localStorage.getItem('ubod-motion'); } catch (e) {}
-const RM = (qm || saved) ? (qm || saved) === 'reduced' : mq.matches;
+const RM = (qm || saved) ? (qm || saved) === 'reduced' : false;
 doc.classList.add(RM ? 'rm' : 'mo');
 const moBtn = document.querySelector('.bar__mo');
 moBtn.setAttribute('aria-pressed', String(!RM));
