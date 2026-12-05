@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="sr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UBOD — tattoo studio</title>
+<meta name="description" content="UBOD — tattoo studio. Dizajn po dogovoru, jedna linija odjednom. Radni nacrt sajta.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="UBOD — tattoo studio">
+<meta property="og:description" content="Dizajn po dogovoru, jedna linija odjednom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body id="top">
+<a class="skip" href="#program">Preskoči na sadržaj</a>
+
+<header class="bar">
+  <a class="bar__logo" href="#top" aria-label="UBOD, na vrh">UBOD<sup>®</sup></a>
+  <p class="bar__meta" aria-hidden="true">[GRAD] / <span data-clock>00:00</span></p>
+  <button class="bar__mo" type="button" aria-pressed="true" title="Uključi/isključi animacije"><i></i><span>Pokret</span></button>
+  <a class="btn btn--sm" href="#book"><span>Zakaži</span></a>
+  <button class="bar__menu" type="button" aria-expanded="false" aria-controls="menu"><span>Meni</span><i></i></button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Glavni meni" aria-hidden="true">
+  <div class="menu__sheet">
+    <ol>
+      <li><a href="#probaj"><b>00</b><span>Probaj</span></a></li>
+      <li><a href="#program"><b>01</b><span>Usluge</span></a></li>
+      <li><a href="#metod"><b>02</b><span>Proces</span></a></li>
+      <li><a href="#spec"><b>03</b><span>Detalji</span></a></li>
+      <li><a href="#faq"><b>04</b><span>Pitanja</span></a></li>
+      <li><a href="#book"><b>05</b><span>Zakaži</span></a></li>
+    </ol>
+    <p class="menu__foot">[email@placeholder] · [telefon]</p>
+  </div>
+</nav>
+
+<div class="ruler" aria-hidden="true"><i class="ruler__mark"><b>000</b></i></div>
+
+<main>
+<!-- ═══ FILM ═══ -->
+<section class="film" id="film" aria-label="Uvod">
+  <div class="film__stick">
+    <canvas class="film__canvas" aria-hidden="true"></canvas>
+    <div class="film__fallback" aria-hidden="true"></div>
+
+    <h1 class="film__title" aria-label="UBOD — tattoo studio"><span aria-hidden="true"><i>U</i><i>B</i><i>O</i><i>D</i></span></h1>
+
+    <div class="beat beat--a" data-win="-.2,-.1,.12,.18"><p>Koža je platno.<br>Linija ostaje.</p></div>
+    <div class="beat beat--b" data-win=".2,.25,.38,.43"><b>B / 01</b><p>Prvo skica.<br>Tek onda<br>igla.</p></div>
+    <div class="beat beat--c" data-win=".4,.46,.58,.63"><b>C / 02</b><p>Ruke —<br>priča koja<br>se vidi.</p></div>
+    <div class="beat beat--d" data-win=".62,.68,.8,.85"><b>D / 03</b><p>Gde god<br>priča traži<br>mesto.</p></div>
+    <div class="beat beat--e" data-win=".84,.9,1.1,1.2"><b>E / 04</b><p>Dizajn je<br>dogovor.</p><a class="btn" href="#probaj"><span>Probaj tetovaže ↓</span></a></div>
+
+    <span class="tag" data-a="0.1,0.3,0.14" data-n="0,0,1" data-win=".24,.3,.38,.43"><i></i>GRUDI / SREDNJI FORMAT</span>
+    <span class="tag" data-a="0.13,-0.58,-0.02" data-n="0,0,1" data-win=".76,.82,.9,.94"><i></i>LIST / SREDNJI FORMAT</span>
+    <span class="tag" data-a="-0.32,0.1,-0.05" data-n="-1,0,0" data-win=".62,.68,.78,.84"><i></i>RUKA / MALI FORMAT</span>
+
+    <div class="film__scroll" aria-hidden="true"><i></i>Skroluj</div>
+    <div class="film__loadline" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ═══ PROBAJ TETOVAŽU ═══ -->
+<section class="sec pv" id="probaj" aria-labelledby="h-probaj">
+  <header class="pv__head">
+    <p class="label">/ 00 — PROBAJ</p>
+    <h2 id="h-probaj" class="rv">Izaberi mesto.<br>Izaberi crtež.</h2>
+  </header>
+  <div class="pv__grid">
+    <div class="pv__stage">
+      <canvas class="pv__canvas" aria-label="3D model tela sa tetovažama. Prevuci levo-desno da ga zarotiraš."></canvas>
+      <p class="pv__now" aria-live="polite"><i></i><span data-now>Cela figura</span></p>
+      <p class="pv__hint">Prevuci da zarotiraš</p>
+      <p class="pv__off" hidden>3D prikaz nije dostupan u ovom pregledaču.</p>
+    </div>
+    <div class="pv__ui">
+      <p class="label">1 — Deo tela</p>
+      <div class="pv__parts" role="group" aria-label="Deo tela">
+        <button type="button" class="pill" data-part="all" aria-pressed="true">Cela figura</button>
+        <button type="button" class="pill" data-part="neck" aria-pressed="false">Vrat</button>
+        <button type="button" class="pill" data-part="chest" aria-pressed="false">Grudi</button>
+        <button type="button" class="pill" data-part="back" aria-pressed="false">Leđa</button>
+        <button type="button" class="pill" data-part="armR" aria-pressed="false">Desna ruka</button>
+        <button type="button" class="pill" data-part="armL" aria-pressed="false">Leva ruka</button>
+        <button type="button" class="pill" data-part="calf" aria-pressed="false">List</button>
+      </div>
+      <p class="label">2 — Dodaj crtež <span class="pv__cnt" data-count>0 / 10</span></p>
+      <div class="pv__designs" role="group" aria-label="Crtež">
+        <button type="button" class="des" data-des="angel"><img src="assets/tattoo/th-angel.webp" alt="" loading="lazy"><span>Anđeo</span></button>
+        <button type="button" class="des" data-des="gothic"><img src="assets/tattoo/th-gothic.webp" alt="" loading="lazy"><span>Gotik</span></button>
+        <button type="button" class="des" data-des="demon"><img src="assets/tattoo/th-demon.webp" alt="" loading="lazy"><span>Demon i ruže</span></button>
+        <button type="button" class="des" data-des="floral"><img src="assets/tattoo/th-floral.webp" alt="" loading="lazy"><span>Cveće</span></button>
+        <button type="button" class="des" data-des="mandala"><img src="assets/tattoo/th-mandala.webp" alt="" loading="lazy"><span>Mandala</span></button>
+        <button type="button" class="des" data-des="geo"><img src="assets/tattoo/th-geo.webp" alt="" loading="lazy"><span>Geometrija</span></button>
+        <button type="button" class="des" data-des="hand"><img src="assets/tattoo/th-hand.webp" alt="" loading="lazy"><span>Skeletna ruka</span></button>
+        <button type="button" class="des" data-des="swallow"><img src="assets/tattoo/th-swallow.webp" alt="" loading="lazy"><span>Lasta</span></button>
+        <button type="button" class="des" data-des="shark"><img src="assets/tattoo/th-shark.webp" alt="" loading="lazy"><span>Ajkula</span></button>
+        <button type="button" class="des" data-des="reaper"><img src="assets/tattoo/th-reaper.webp" alt="" loading="lazy"><span>Žetelac</span></button>
+        <button type="button" class="des" data-des="smoker"><img src="assets/tattoo/th-smoker.webp" alt="" loading="lazy"><span>Lubanja</span></button>
+        <button type="button" class="des" data-des="faces"><img src="assets/tattoo/th-faces.webp" alt="" loading="lazy"><span>Lica</span></button>
+        <button type="button" class="des" data-des="koi"><img src="assets/tattoo/th-koi.webp" alt="" loading="lazy"><span>Koi</span></button>
+        <button type="button" class="des" data-des="knife"><img src="assets/tattoo/th-knife.webp" alt="" loading="lazy"><span>Nož</span></button>
+        <button type="button" class="des" data-des="masks"><img src="assets/tattoo/th-masks.webp" alt="" loading="lazy"><span>Maske</span></button>
+      </div>
+      <p class="label">Na ovom delu</p>
+      <div class="pv__layers" data-layers></div>
+      <p class="label">3 — Podesi izabranu</p>
+      <div class="pv__xf" role="group" aria-label="Pomeri, zarotiraj, promeni veličinu">
+        <button type="button" data-xf="-1,0,0,1" aria-label="Levo">←</button>
+        <button type="button" data-xf="1,0,0,1" aria-label="Desno">→</button>
+        <button type="button" data-xf="0,1,0,1" aria-label="Gore">↑</button>
+        <button type="button" data-xf="0,-1,0,1" aria-label="Dole">↓</button>
+        <button type="button" data-xf="0,0,1,1" aria-label="Zarotiraj ulevo">↺</button>
+        <button type="button" data-xf="0,0,-1,1" aria-label="Zarotiraj udesno">↻</button>
+        <button type="button" data-xf="0,0,0,0.92" aria-label="Smanji">−</button>
+        <button type="button" data-xf="0,0,0,1.09" aria-label="Povećaj">+</button>
+        <button type="button" data-xf-reset class="pv__rs">Reset</button>
+      </div>
+      <div class="pv__act">
+        <button type="button" class="btn btn--ghost btn--sm" data-clear><span>Skini izabranu</span></button>
+        <button type="button" class="btn btn--ghost btn--sm" data-clear-all><span>Skini sve</span></button>
+        <a class="btn btn--sm" href="#book"><span>Zakaži konsultaciju</span></a>
+      </div>
+      <p class="label">4 — Početna figura</p>
+      <div class="pv__act">
+        <button type="button" class="btn btn--sm" data-home-save><span>Koristi na početnoj</span></button>
+        <button type="button" class="btn btn--ghost btn--sm" data-home-reset><span>Vrati osnovnu</span></button>
+        <button type="button" class="btn btn--ghost btn--sm" data-home-copy><span>Kopiraj raspored</span></button>
+      </div>
+      <p class="pv__msg" data-msg role="status"></p>
+      <p class="pv__note">Crteži su uzorci za probu, ne radovi studija. Stvarni dizajn radimo po meri.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROGRAMI ═══ -->
+<section class="sec sec--programs" id="program" aria-labelledby="h-program">
+  <header class="sec__head">
+    <p class="label">/ 01 — USLUGE</p>
+    <h2 id="h-program" class="rv">Tri<br>usluge.</h2>
+    <p class="lede">Opisi su radni nacrt — zameni ih stvarnim sadržajem studija.</p>
+    <div class="skull" id="skull" aria-hidden="true"><canvas></canvas></div>
+  </header>
+  <ul class="rows">
+    <li class="row">
+      <button class="row__btn" type="button" aria-expanded="false">
+        <span class="row__n">01</span><span class="row__t">NOVO</span><span class="row__d">Dizajn po meri · skica · sesija</span><span class="row__x" aria-hidden="true"></span>
+      </button>
+      <div class="row__panel"><div><p>Ideja postaje crtež, crtež postaje tetovaža. Dizajn se radi za tebe, ne iz kataloga.</p><dl><dt>Sesija</dt><dd>[trajanje]</dd><dt>Depozit</dt><dd>[— uneti]</dd><dt>Cena</dt><dd>[— uneti]</dd></dl></div></div>
+    </li>
+    <li class="row">
+      <button class="row__btn" type="button" aria-expanded="false">
+        <span class="row__n">02</span><span class="row__t">COVER</span><span class="row__d">Prekrivanje starih radova</span><span class="row__x" aria-hidden="true"></span>
+      </button>
+      <div class="row__panel"><div><p>Stari rad dobija novi dizajn. Procena se radi uživo, pre dogovora o terminu.</p><dl><dt>Procena</dt><dd>[uživo / foto]</dd><dt>Depozit</dt><dd>[— uneti]</dd><dt>Cena</dt><dd>[— uneti]</dd></dl></div></div>
+    </li>
+    <li class="row">
+      <button class="row__btn" type="button" aria-expanded="false">
+        <span class="row__n">03</span><span class="row__t">MALO</span><span class="row__d">Fine line · minimal · mali formati</span><span class="row__x" aria-hidden="true"></span>
+      </button>
+      <div class="row__panel"><div><p>Mala, precizna slova, simboli i linije. Kratka sesija, jasna cena.</p><dl><dt>Sesija</dt><dd>[trajanje]</dd><dt>Depozit</dt><dd>[— uneti]</dd><dt>Cena</dt><dd>[od — uneti]</dd></dl></div></div>
+    </li>
+  </ul>
+</section>
+
+<!-- ═══ PROCES ═══ -->
+<section class="proc" id="metod" aria-labelledby="h-metod">
+  <div class="proc__stick">
+    <header class="proc__head">
+      <p class="label">/ 02 — PROCES</p>
+      <h2 id="h-metod" class="rv">Četiri<br>koraka.</h2>
+    </header>
+    <div class="proc__stage">
+      <div class="proc__copy">
+        <div class="proc__num" aria-hidden="true"><b data-pn>01</b><span>/ 04</span></div>
+        <ol class="proc__list">
+          <li class="is-on"><h3>Razgovor</h3><p>Ideja, mesto na telu, veličina. Bez obaveze.</p></li>
+          <li><h3>Skica</h3><p>Dizajn se odobrava pre nego što igla dotakne kožu.</p></li>
+          <li><h3>Sesija</h3><p>Sterilna oprema, jedan klijent, bez žurbe.</p></li>
+          <li><h3>Nega</h3><p>Pisano uputstvo za zarastanje. Retuš po dogovoru. [Potvrditi uslove.]</p></li>
+        </ol>
+      </div>
+      <div class="proc__board" aria-hidden="true">
+        <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+        <svg viewBox="0 0 400 400" focusable="false">
+<defs>
+  <mask id="pm" maskUnits="userSpaceOnUse" x="-230" y="-230" width="460" height="460"><path id="spr" d="M0 0" fill="none" stroke="#fff" stroke-width="52" stroke-linecap="round"/></mask>
+  <clipPath id="cd"><rect id="cdr" x="-260" y="-260" width="0" height="520"/></clipPath>
+  <clipPath id="cc"><rect id="ccr" x="-260" y="-260" width="520" height="520"/></clipPath>
+  <clipPath id="bc"><rect x="0" y="0" width="400" height="400"/></clipPath>
+  <linearGradient id="pg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2b69e"/><stop offset=".5" stop-color="#cf9c83"/><stop offset="1" stop-color="#a6725b"/></linearGradient>
+  <radialGradient id="sm"><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+  <mask id="skm" maskUnits="userSpaceOnUse" x="-440" y="-440" width="880" height="880"><rect x="-430" y="-430" width="860" height="860" fill="url(#sm)"/></mask>
+  <filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .36  0 0 0 0 .2  0 0 0 0 .14  0 0 0 .55 0"/></filter>
+  <filter id="rough" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/></filter>
+</defs>
+<g clip-path="url(#bc)"><g id="cam">
+  <g id="fig">
+    <circle class="dr" pathLength="1" cx="200" cy="92" r="34"/>
+    <path class="dr" pathLength="1" d="M118 178Q200 142 282 178L270 330Q200 346 130 330Z"/>
+    <path class="dr" pathLength="1" d="M118 178L90 304M282 178L310 304"/>
+    <path class="dr" pathLength="1" d="M90 364H310M90 354V374M310 354V374"/>
+    <path class="dr" pathLength="1" d="M300 40h64v44h-34l-14 14V84h-16z"/>
+    <text x="200" y="392" text-anchor="middle">[ ? CM ]</text>
+  </g>
+  <g id="dz" transform="translate(236 222) scale(.3)">
+    <g id="skin" mask="url(#skm)" style="stroke:none">
+      <rect x="-430" y="-430" width="860" height="860" fill="url(#sk)"/>
+      <rect x="-430" y="-430" width="860" height="860" filter="url(#gr)" opacity=".55"/>
+      <ellipse id="rd" rx="200" ry="200" fill="#d6453c" opacity="0" style="mix-blend-mode:multiply"/>
+    </g>
+    <g id="stn" fill="none" stroke="#5b4a8c"></g>
+    <g clip-path="url(#cc)"><g mask="url(#pm)"><g id="ink" filter="url(#rough)" fill="none" stroke="#121217" stroke-linecap="round"></g></g></g>
+    <g clip-path="url(#cd)"><g id="bull" filter="url(#rough)" fill="none" stroke="#121217"></g></g>
+    <g id="wp" style="stroke:none"><rect id="wpr" x="-45" y="-230" width="90" height="460" fill="url(#pg)"/></g>
+    <g id="bb" style="stroke:#fff;fill:rgba(255,255,255,.22)"></g>
+    <g class="needle acc" id="nd"><path d="M0 0L-9 -34H9Z"/><path d="M-5 -34V-96H5V-34"/></g>
+    <g id="ck" class="acc"><circle r="26" fill="#0b0b0c"/><path d="M-12 1L-3 11L13 -9"/></g>
+  </g>
+  <g id="rt" class="acc" fill="none"></g>
+</g></g>
+<rect id="pb" x="92" y="374" width="216" height="24" fill="#0b0b0c" opacity="0"/>
+<text id="pt" x="200" y="392" text-anchor="middle" style="opacity:0">[ RETUŠ PO DOGOVORU ]</text></svg>
+        <span class="proc__cap" data-pcap>ŠTA SE DOGAĐA: RAZGOVOR</span>
+      </div>
+    </div>
+    <div class="proc__bar" aria-hidden="true"><i data-pbar></i><span></span><span></span><span></span><span></span></div>
+  </div>
+</section>
+
+<!-- ═══ DETALJI ═══ -->
+<section class="sec sec--map" id="spec" aria-labelledby="h-spec">
+  <header class="sec__head">
+    <p class="label">/ 03 — DETALJI</p>
+    <h2 id="h-spec" class="rv">Gde na<br>telu.</h2>
+    <p class="lede">Izaberi zonu. Svaka ima drugačiji karakter i drugačiju priču.</p>
+  </header>
+  <div class="map">
+    <div class="map__fig">
+      <div class="map__tog" role="group" aria-label="Pogled na telo">
+        <button type="button" aria-pressed="true" data-view="front">Napred</button><button type="button" aria-pressed="false" data-view="back">Leđa</button>
+      </div>
+      <div class="map__body" data-view="front">
+        <svg viewBox="0 0 240 520" aria-hidden="true" focusable="false">
+          <g class="shell">
+            <ellipse cx="120" cy="44" rx="24" ry="30"/>
+            <path d="M108 72V92M132 72V92"/>
+            <path d="M58 114Q120 90 182 114L172 302Q120 316 68 302Z"/>
+            <path d="M58 114C40 150 36 220 30 332L52 334C56 262 66 202 72 152"/>
+            <path d="M182 114C200 150 204 220 210 332L188 334C184 262 174 202 168 152"/>
+            <path d="M68 302L84 504H112L120 336L128 504H156L172 302"/>
+          </g>
+          <g class="rules"><path d="M59 130H180"/><path d="M58 150H181"/><path d="M57 170H182"/><path d="M56 190H183"/><path d="M56 210H184"/><path d="M55 230H184"/><path d="M54 250H185"/><path d="M53 270H186"/><path d="M52 290H187"/></g>
+          <g class="only-back"><path d="M120 92V306"/><path d="M78 130C96 170 104 170 118 150M162 130C144 170 136 170 122 150"/></g>
+        </svg>
+        <div class="map__hs"></div>
+      </div>
+    </div>
+    <div class="map__card" aria-live="polite">
+      <p class="label" data-zl>ZONA 01 / 06</p>
+      <h3 data-zn>Rame</h3>
+      <p class="map__desc" data-zd></p>
+      <dl><dt>Dobro za</dt><dd data-zf></dd><dt>Veličina</dt><dd>[uneti]</dd><dt>Sesija</dt><dd>[uneti]</dd></dl>
+      <a class="btn" href="#book" data-zbook><span>Zakaži za ovu zonu →</span></a>
+    </div>
+  </div>
+  <div class="styles">
+    <p class="label">STILOVI — ilustracije su primeri, ne radovi studija</p>
+    <ul class="tiles"><li class="tile"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="dr" pathLength="1" d="M14 90C34 30 56 110 74 56S96 24 108 34"/><path class="dr" pathLength="1" d="M84 70L88 82L100 86L88 90L84 102L80 90L68 86L80 82Z"/></svg><span><b>01</b>Fine line</span></li><li class="tile"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="dr" pathLength="1" d="M60 60L106 60"/><path class="dr" pathLength="1" d="M60 60L99.8 83"/><path class="dr" pathLength="1" d="M60 60L83 99.8"/><path class="dr" pathLength="1" d="M60 60L60 106"/><path class="dr" pathLength="1" d="M60 60L37 99.8"/><path class="dr" pathLength="1" d="M60 60L20.2 83"/><path class="dr" pathLength="1" d="M60 60L14 60"/><path class="dr" pathLength="1" d="M60 60L20.2 37"/><path class="dr" pathLength="1" d="M60 60L37 20.2"/><path class="dr" pathLength="1" d="M60 60L60 14"/><path class="dr" pathLength="1" d="M60 60L83 20.2"/><path class="dr" pathLength="1" d="M60 60L99.8 37"/><circle class="dr" pathLength="1" cx="60" cy="60" r="46"/><circle class="dr" pathLength="1" cx="60" cy="60" r="24"/><circle class="dr" pathLength="1" cx="60" cy="60" r="8"/></svg><span><b>02</b>Ornament</span></li><li class="tile"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="dr" pathLength="1" d="M60 112C58 80 62 50 66 14"/><path class="dr" pathLength="1" d="M60 100C30 96 26 78 52 80"/><path class="dr" pathLength="1" d="M60 82C90 78 94 60 68 62"/><path class="dr" pathLength="1" d="M60 64C30 60 26 42 52 44"/><path class="dr" pathLength="1" d="M60 46C90 42 94 24 68 26"/><path class="dr" pathLength="1" d="M60 28C30 24 26 6 52 8"/></svg><span><b>03</b>Botanika</span></li><li class="tile"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="dr" pathLength="1" d="M20 100L44 24L68 100M30 72H58"/><path class="dr" pathLength="1" d="M82 24V100M82 24H98C112 24 112 60 98 60H82M98 60C114 60 114 100 98 100H82"/></svg><span><b>04</b>Tipografija</span></li><li class="tile"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="dr" pathLength="1" d="M60 14L108 96H12Z"/><path class="dr" pathLength="1" d="M60 40L88 84H32Z"/><path class="dr" pathLength="1" d="M60 14V96"/><circle class="dr" pathLength="1" cx="60" cy="72" r="14"/></svg><span><b>05</b>Geometrija</span></li><li class="tile"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="fill" d="M18 100C18 40 50 18 102 18C102 70 74 100 18 100Z"/><path class="dr" pathLength="1" d="M28 90C46 70 66 50 92 28"/><circle class="fill" cx="96" cy="94" r="8"/></svg><span><b>06</b>Blackwork</span></li></ul>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section class="sec sec--faq" id="faq" aria-labelledby="h-faq">
+  <header class="sec__head">
+    <p class="label">/ 04 — PITANJA</p>
+    <h2 id="h-faq" class="rv">Kratki<br>odgovori.</h2>
+  </header>
+  <div class="faq">
+    <div class="qa"><h3><button type="button" aria-expanded="false"><span>Da li boli?</span><i></i></button></h3><div class="qa__a"><div><p>Zavisi od mesta i od osobe. [Uneti stvaran odgovor studija.]</p></div></div></div>
+    <div class="qa"><h3><button type="button" aria-expanded="false"><span>Mogu li da donesem svoju ideju?</span><i></i></button></h3><div class="qa__a"><div><p>Da. Ideja, reference i mesto na telu su početak razgovora.</p></div></div></div>
+    <div class="qa"><h3><button type="button" aria-expanded="false"><span>Šta ako imam zdravstvenih tegoba?</span><i></i></button></h3><div class="qa__a"><div><p>Javi pre termina. Za bilo kakvu sumnju prvo pitaj lekara.</p></div></div></div>
+    <div class="qa"><h3><button type="button" aria-expanded="false"><span>Kako se plaća i otkazuje?</span><i></i></button></h3><div class="qa__a"><div><p>[Uneti stvarne uslove plaćanja i otkazivanja.]</p></div></div></div>
+  </div>
+</section>
+
+<!-- ═══ BOOK ═══ -->
+<section class="sec sec--book" id="book" aria-labelledby="h-book">
+  <header class="sec__head">
+    <p class="label">/ 05 — ZAKAŽI</p>
+    <h2 id="h-book" class="rv">Prva<br>skica.</h2>
+    <p class="lede">Pošalji ideju i mesto na telu. Odgovor stiže na email.</p>
+  </header>
+  <form class="form" novalidate>
+    <label class="f"><span>Ime</span><input name="name" type="text" autocomplete="name" required></label>
+    <label class="f"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+    <fieldset class="f f--chips"><legend>Usluga</legend>
+      <label><input type="radio" name="prog" value="Nova tetovaža" checked><span>Novo</span></label>
+      <label><input type="radio" name="prog" value="Cover-up"><span>Cover</span></label>
+      <label><input type="radio" name="prog" value="Mali rad"><span>Malo</span></label>
+      <label><input type="radio" name="prog" value="Nisam siguran/na"><span>Ne znam</span></label>
+    </fieldset>
+    <label class="f f--wide"><span>Ideja i mesto na telu</span><textarea name="goal" rows="3" required></textarea></label>
+    <p class="form__err" role="alert" hidden></p>
+    <button class="btn btn--xl" type="submit"><span>Pripremi poruku →</span></button>
+  </form>
+  <div class="result" hidden tabindex="-1">
+    <p class="label">/ NIJE POSLATO</p>
+    <h3>Poruka je spremna.<br>Još nije poslata.</h3>
+    <p class="result__note"></p>
+    <pre class="result__text"></pre>
+    <div class="result__act"><button class="btn" type="button" data-copy><span>Kopiraj tekst</span></button><a class="btn btn--ghost" data-mail hidden><span>Otvori email</span></a><button class="btn btn--ghost" type="button" data-back><span>Izmeni</span></button></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <svg class="foot__mark" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="10" y="10" width="100" height="100"/><path d="M10 60h100M60 10v100"/><circle cx="60" cy="60" r="30"/></g></svg>
+  <p class="foot__word" aria-hidden="true">UBOD</p>
+  <div class="foot__row"><span>© <span data-year></span> UBOD</span><span>[adresa] · [email] · [telefon]</span><a href="#top">Na vrh ↑</a></div>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+<noscript><style>.film{height:auto}.film__stick{position:relative}</style></noscript>
+</body>
+</html>
